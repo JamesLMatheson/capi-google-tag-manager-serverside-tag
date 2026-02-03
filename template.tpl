@@ -58,6 +58,13 @@ ___TEMPLATE_PARAMETERS___
     "help": "To use the Conversions API, you need to use the access token for auth. See \u003ca href\u003d\"https://docs.snap.com/api/marketing-api/Conversions-API/GetStarted#access-token\"\u003ehere\u003c/a\u003e to generate the token."
   },
   {
+    "type": "CHECKBOX",
+    "name": "validate",
+    "checkboxText": "Send events to test endpoint (/validate)",
+    "simpleValueType": true,
+    "alwaysInSummary": true
+  },
+  {
     "type": "SELECT",
     "name": "inheritEventName",
     "displayName": "Event Name Setup Method",
